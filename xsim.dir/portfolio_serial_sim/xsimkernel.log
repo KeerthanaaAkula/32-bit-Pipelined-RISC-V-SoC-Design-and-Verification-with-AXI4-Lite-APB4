@@ -1,0 +1,7 @@
+Running: xsim.dir/portfolio_serial_sim/xsimk.exe -runall -simmode gui -testplusarg CASE=programs/directed -wdb portfolio_serial_sim.wdb -simrunnum 0 -socket 52267
+Design successfully loaded
+Design Loading Memory Usage: 11136 KB (Peak: 11136 KB)
+Design Loading CPU Usage: 61 ms
+Simulation completed
+Simulation Memory Usage: 13316 KB (Peak: 13316 KB)
+Simulation CPU Usage: 108 ms

@@ -1,0 +1,7 @@
+Running: xsim.dir/portfolio_bridge_nowait_sim/xsimk.exe -runall -simmode gui -wdb portfolio_bridge_nowait_sim.wdb -simrunnum 0 -socket 52271
+Design successfully loaded
+Design Loading Memory Usage: 11068 KB (Peak: 11068 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 12180 KB (Peak: 12180 KB)
+Simulation CPU Usage: 77 ms

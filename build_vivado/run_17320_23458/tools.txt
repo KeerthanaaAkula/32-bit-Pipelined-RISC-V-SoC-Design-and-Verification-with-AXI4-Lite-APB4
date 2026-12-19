@@ -1,0 +1,8 @@
+D:\2025.2\Vivado\bin\vivado
+D:\2025.2\Vivado\bin\vivado.bat
+D:\2025.2\Vivado\bin\xvlog
+D:\2025.2\Vivado\bin\xvlog.bat
+D:\2025.2\Vivado\bin\xelab
+D:\2025.2\Vivado\bin\xelab.bat
+D:\2025.2\Vivado\bin\xsim
+D:\2025.2\Vivado\bin\xsim.bat

@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Dec 19 12:36:44 2026
+# Process ID         : 16680
+# Current directory  : C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio
+# Command line       : xsim.exe -log C:\Users\KEERTHANA\Documents\GitHub\rv32-portfolio\build_vivado\run_17320_23458\sim\unmapped_load.log -mode tcl -source {xsim.dir/portfolio_soc_sim/xsim_script.tcl}
+# Log file           : C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/build_vivado/run_17320_23458/sim/unmapped_load.log
+# Journal file       : C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio\xsim.jou
+# Running On         : DESKTOP-1H47FAE
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-1235U
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16849 MB
+# Swap memory        : 6442 MB
+# Total Virtual      : 23291 MB
+# Available Virtual  : 753 MB
+#-----------------------------------------------------------
+source xsim.dir/portfolio_soc_sim/xsim_script.tcl
+# xsim {portfolio_soc_sim} -testplusarg CASE=programs/unmapped_load -autoloadwcfg -runall -onfinish quit -onerror quit
+Time resolution is 1 ps
+run -all
+PASS case=programs/unmapped_load serial=0 retired=1 stores=0 cycles=5 load_stalls=0 memory_stalls=0 redirects=0 fault=4 gpio=00000000
+$finish called at time : 86 ns : File "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/tb/tb_soc.sv" Line 65
+exit 0
+INFO: [Common 17-206] Exiting xsim at Sat Dec 19 12:36:46 2026...

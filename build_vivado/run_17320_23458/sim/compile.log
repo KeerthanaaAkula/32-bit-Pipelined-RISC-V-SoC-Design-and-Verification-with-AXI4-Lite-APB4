@@ -1,0 +1,24 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/rtl/rv32_decode.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_decode
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/rtl/rv32_alu.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_alu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/rtl/rv32_pipeline.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_pipeline
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/rtl/rv32_axi_master.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_axi_master
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/rtl/axi_lite_apb_bridge.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_lite_apb_bridge
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/rtl/apb_gpio.sv" into library work
+INFO: [VRFC 10-311] analyzing module apb_gpio
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/rtl/rv32_soc.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_soc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/rtl/rv32_demo_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module rv32_demo_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/tb/tb_soc.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_soc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/tb/tb_bridge.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_bridge
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/tb/tb_demo_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_demo_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/KEERTHANA/Documents/GitHub/rv32-portfolio/tb/tb_soc_reset.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_soc_reset

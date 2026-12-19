@@ -1,0 +1,7 @@
+Running: xsim.dir/portfolio_bridge_sim/xsimk.exe -wdb C:\Users\KEERTHANA\Documents\GitHub\rv32-portfolio\build_vivado\run_17320_23458\sim\bridge.wdb -simmode gui -simrunnum 0 -socket 52269
+Design successfully loaded
+Design Loading Memory Usage: 11156 KB (Peak: 11156 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 12280 KB (Peak: 12280 KB)
+Simulation CPU Usage: 93 ms

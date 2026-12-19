@@ -1,0 +1,20 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --timescale 1ns/1ps work.tb_soc -s portfolio_soc_sim -debug typical -log C:\Users\KEERTHANA\Documents\GitHub\rv32-portfolio\build_vivado\run_17320_23458\sim\elab_portfolio_soc_sim.log 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.rv32_decode
+Compiling module work.rv32_alu
+Compiling module work.rv32_pipeline
+Compiling module work.rv32_axi_master
+Compiling module work.axi_lite_apb_bridge
+Compiling module work.apb_gpio_default
+Compiling module work.rv32_soc(ROM_FILE="")
+Compiling module work.tb_soc
+Built simulation snapshot portfolio_soc_sim

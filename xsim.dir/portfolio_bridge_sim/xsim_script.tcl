@@ -1,0 +1,1 @@
+xsim {portfolio_bridge_sim} -wdb {C:\Users\KEERTHANA\Documents\GitHub\rv32-portfolio\build_vivado\run_17320_23458\sim\bridge.wdb} -autoloadwcfg -tclbatch {scripts/xsim_wave.tcl} -onfinish quit -onerror quit

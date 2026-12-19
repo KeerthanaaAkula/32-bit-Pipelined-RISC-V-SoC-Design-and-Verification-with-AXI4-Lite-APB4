@@ -1,0 +1,7 @@
+Running: xsim.dir/portfolio_soc_sim/xsimk.exe -runall -simmode gui -testplusarg CASE=programs/wrong_path_fault -wdb portfolio_soc_sim.wdb -simrunnum 0 -socket 52259
+Design successfully loaded
+Design Loading Memory Usage: 10240 KB (Peak: 10240 KB)
+Design Loading CPU Usage: 62 ms
+Simulation completed
+Simulation Memory Usage: 12352 KB (Peak: 12352 KB)
+Simulation CPU Usage: 93 ms

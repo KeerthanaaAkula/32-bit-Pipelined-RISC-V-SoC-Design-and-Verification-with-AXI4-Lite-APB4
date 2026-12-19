@@ -1,0 +1,4 @@
+Vivado version: 2025.2
+Part: xc7a35tcpg236-1
+Target period: 10.000 ns; board IO constraints not supplied
+Requested route: 1. Inspect timing and DRC reports before claiming closure.

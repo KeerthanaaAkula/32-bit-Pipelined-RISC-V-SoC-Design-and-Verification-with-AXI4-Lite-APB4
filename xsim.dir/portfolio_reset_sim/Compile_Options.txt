@@ -1,0 +1,1 @@
+--timescale "1ns/1ps" "work.tb_soc_reset" -s "portfolio_reset_sim" -debug "typical" -log "C:\Users\KEERTHANA\Documents\GitHub\rv32-portfolio\build_vivado\run_17320_23458\sim\elab_portfolio_reset_sim.log" 
