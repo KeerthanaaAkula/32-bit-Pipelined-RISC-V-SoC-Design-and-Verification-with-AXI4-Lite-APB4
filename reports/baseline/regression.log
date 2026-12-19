@@ -1,0 +1,115 @@
+PASS case=programs/apb_error serial=0 retired=1 stores=0 cycles=12 load_stalls=0 memory_stalls=7 redirects=0 fault=4 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 156ns; walltime 0.000 s; speed 819.780 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB
+PASS case=programs/apb_read_error serial=0 retired=1 stores=0 cycles=11 load_stalls=0 memory_stalls=6 redirects=0 fault=4 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 146ns; walltime 0.001 s; speed 270.096 us/s
+- Verilator: cpu 0.001 s on 1 threads; allocated 2 MB
+PASS case=programs/directed serial=0 retired=95 stores=10 cycles=204 load_stalls=6 memory_stalls=77 redirects=11 fault=0 gpio=0000002a
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 2us; walltime 0.001 s; speed 1.781 ms/s
+- Verilator: cpu 0.001 s on 1 threads; allocated 2 MB
+PASS case=programs/ecall serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=5 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 76ns; walltime 0.000 s; speed 283.880 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB
+PASS case=programs/illegal serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=1 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 76ns; walltime 0.000 s; speed 568.484 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB
+PASS case=programs/misaligned_branch serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=2 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 76ns; walltime 0.000 s; speed 307.929 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB
+PASS case=programs/misaligned_jump serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=2 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 76ns; walltime 0.000 s; speed 338.290 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB
+PASS case=programs/misaligned_load serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=3 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 76ns; walltime 0.000 s; speed 402.195 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB
+PASS case=programs/misaligned_store serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=3 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 76ns; walltime 0.000 s; speed 373.171 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB
+PASS case=programs/random_100 serial=0 retired=396 stores=59 cycles=707 load_stalls=64 memory_stalls=215 redirects=14 fault=0 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 7us; walltime 0.009 s; speed 778.144 us/s
+- Verilator: cpu 0.009 s on 1 threads; allocated 2 MB
+PASS case=programs/random_101 serial=0 retired=407 stores=70 cycles=955 load_stalls=79 memory_stalls=449 redirects=8 fault=0 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 10us; walltime 0.011 s; speed 875.316 us/s
+- Verilator: cpu 0.011 s on 1 threads; allocated 2 MB
+PASS case=programs/random_102 serial=0 retired=391 stores=59 cycles=727 load_stalls=75 memory_stalls=241 redirects=8 fault=0 gpio=00000001
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 7us; walltime 0.004 s; speed 1.703 ms/s
+- Verilator: cpu 0.004 s on 1 threads; allocated 2 MB
+PASS case=programs/random_103 serial=0 retired=399 stores=71 cycles=880 load_stalls=69 memory_stalls=384 redirects=12 fault=0 gpio=00000004
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 9us; walltime 0.003 s; speed 2.611 ms/s
+- Verilator: cpu 0.003 s on 1 threads; allocated 2 MB
+PASS case=programs/random_104 serial=0 retired=404 stores=67 cycles=775 load_stalls=76 memory_stalls=267 redirects=12 fault=0 gpio=00000072
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 8us; walltime 0.003 s; speed 2.303 ms/s
+- Verilator: cpu 0.003 s on 1 threads; allocated 2 MB
+PASS case=programs/random_105 serial=0 retired=402 stores=60 cycles=783 load_stalls=66 memory_stalls=293 redirects=9 fault=0 gpio=00f60000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 8us; walltime 0.005 s; speed 1.674 ms/s
+- Verilator: cpu 0.005 s on 1 threads; allocated 2 MB
+PASS case=programs/random_106 serial=0 retired=386 stores=60 cycles=726 load_stalls=71 memory_stalls=241 redirects=12 fault=0 gpio=0000000d
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 7us; walltime 0.009 s; speed 858.087 us/s
+- Verilator: cpu 0.008 s on 1 threads; allocated 2 MB
+PASS case=programs/random_107 serial=0 retired=408 stores=72 cycles=912 load_stalls=79 memory_stalls=397 redirects=12 fault=0 gpio=fffffe59
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 9us; walltime 0.003 s; speed 2.891 ms/s
+- Verilator: cpu 0.003 s on 1 threads; allocated 2 MB
+PASS case=programs/random_108 serial=0 retired=414 stores=72 cycles=908 load_stalls=71 memory_stalls=397 redirects=11 fault=0 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 9us; walltime 0.006 s; speed 1.543 ms/s
+- Verilator: cpu 0.006 s on 1 threads; allocated 2 MB
+PASS case=programs/random_109 serial=0 retired=391 stores=64 cycles=776 load_stalls=62 memory_stalls=293 redirects=13 fault=0 gpio=00000001
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 8us; walltime 0.003 s; speed 2.922 ms/s
+- Verilator: cpu 0.003 s on 1 threads; allocated 2 MB
+PASS case=programs/readonly serial=0 retired=1 stores=0 cycles=12 load_stalls=0 memory_stalls=7 redirects=0 fault=4 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 156ns; walltime 0.000 s; speed 534.164 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB
+PASS case=programs/reserved_shift serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=1 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 76ns; walltime 0.001 s; speed 83.205 us/s
+- Verilator: cpu 0.001 s on 1 threads; allocated 2 MB
+PASS case=programs/unmapped_load serial=0 retired=1 stores=0 cycles=5 load_stalls=0 memory_stalls=0 redirects=0 fault=4 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 86ns; walltime 0.000 s; speed 200.405 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB
+PASS case=programs/unsupported_mul serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=1 gpio=00000000
+- tb/tb_soc.sv:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 76ns; walltime 0.000 s; speed 439.070 us/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB

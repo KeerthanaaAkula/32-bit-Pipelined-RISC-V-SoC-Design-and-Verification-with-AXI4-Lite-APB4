@@ -1,0 +1,13 @@
+{
+  "clock": "clk",
+  "target_period_ns": 10.0,
+  "fmax_mhz": 56.107276916503906,
+  "worst_endpoint": {
+    "cell": "soc.rom.0.1",
+    "port": "ADA9"
+  },
+  "setup_endpoints": 1967,
+  "failing_setup_endpoints": 393,
+  "wns_ns": -7.823,
+  "tns_ns": -2014.66
+}

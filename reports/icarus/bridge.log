@@ -1,0 +1,2 @@
+PASS bridge transfers=22 writes=10 reads=12 apb_wait_cycles=66 configured_wait=3 gpio=00000000
+tb/tb_bridge.sv:148: $finish called at 2970000 (1ps)

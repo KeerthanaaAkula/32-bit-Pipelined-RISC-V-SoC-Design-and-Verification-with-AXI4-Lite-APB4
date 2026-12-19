@@ -1,0 +1,2 @@
+PASS reset cold_warm=2 one_word_ram=1 one_word_rom=1
+tb/tb_soc_reset.sv:69: $finish called at 500000 (1ps)

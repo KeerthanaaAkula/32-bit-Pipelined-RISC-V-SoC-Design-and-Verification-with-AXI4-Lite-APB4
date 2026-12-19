@@ -1,0 +1,63 @@
+{
+   "creator": "Yosys 0.72+30 (git sha1 dd2fec0f2, Release, Clang /usr/bin/clang++ 21.1.8)",
+   "invocation": "stat -json -tech xilinx ",
+   "modules": {
+      "\\rv32_demo_top": {
+         "num_wires":         1811,
+         "num_wire_bits":     5922,
+         "num_pub_wires":     100,
+         "num_pub_wire_bits": 1418,
+         "num_ports":         5,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         2968,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$scopeinfo": 7,
+            "CARRY4": 74,
+            "FDRE": 1282,
+            "INV": 3,
+            "LUT2": 198,
+            "LUT3": 196,
+            "LUT4": 208,
+            "LUT5": 555,
+            "LUT6": 440,
+            "MUXF7": 3,
+            "RAMB18E1": 1,
+            "RAMB36E1": 1
+         },
+         "estimated_num_lc": 1399
+      }
+   },
+      "design": {
+         "num_wires":         1811,
+         "num_wire_bits":     5922,
+         "num_pub_wires":     100,
+         "num_pub_wire_bits": 1418,
+         "num_ports":         5,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         2968,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$scopeinfo": 7,
+            "CARRY4": 74,
+            "FDRE": 1282,
+            "INV": 3,
+            "LUT2": 198,
+            "LUT3": 196,
+            "LUT4": 208,
+            "LUT5": 555,
+            "LUT6": 440,
+            "MUXF7": 3,
+            "RAMB18E1": 1,
+            "RAMB36E1": 1
+         },
+         "estimated_num_lc": 1399
+      }
+}
+

@@ -1,0 +1,87 @@
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/apb_error/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/apb_error serial=0 retired=1 stores=0 cycles=12 load_stalls=0 memory_stalls=7 redirects=0 fault=4 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 156000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/apb_read_error/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/apb_read_error serial=0 retired=1 stores=0 cycles=11 load_stalls=0 memory_stalls=6 redirects=0 fault=4 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 146000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/directed/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/directed serial=0 retired=95 stores=10 cycles=204 load_stalls=6 memory_stalls=77 redirects=11 fault=0 gpio=0000002a
+tb/tb_soc.sv:65: $finish called at 2076000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/ecall/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/ecall serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=5 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 76000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/illegal/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/illegal serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=1 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 76000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/load_from_byte_lanes/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/load_from_byte_lanes serial=0 retired=15 stores=1 cycles=19 load_stalls=0 memory_stalls=0 redirects=0 fault=0 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 226000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/misaligned_branch/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/misaligned_branch serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=2 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 76000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/misaligned_jalr/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/misaligned_jalr serial=0 retired=1 stores=0 cycles=5 load_stalls=0 memory_stalls=0 redirects=0 fault=2 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 86000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/misaligned_jump/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/misaligned_jump serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=2 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 76000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/misaligned_load/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/misaligned_load serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=3 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 76000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/misaligned_store/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/misaligned_store serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=3 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 76000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/not_taken_misaligned_branch/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/not_taken_misaligned_branch serial=0 retired=1 stores=0 cycles=5 load_stalls=0 memory_stalls=0 redirects=0 fault=0 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 86000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/precise_mmio_fault/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/precise_mmio_fault serial=0 retired=3 stores=1 cycles=20 load_stalls=0 memory_stalls=13 redirects=0 fault=4 gpio=0000002a
+tb/tb_soc.sv:65: $finish called at 236000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_100/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_100 serial=0 retired=396 stores=59 cycles=707 load_stalls=64 memory_stalls=215 redirects=14 fault=0 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 7106000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_101/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_101 serial=0 retired=407 stores=70 cycles=955 load_stalls=79 memory_stalls=449 redirects=8 fault=0 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 9586000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_102/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_102 serial=0 retired=391 stores=59 cycles=727 load_stalls=75 memory_stalls=241 redirects=8 fault=0 gpio=00000001
+tb/tb_soc.sv:65: $finish called at 7306000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_103/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_103 serial=0 retired=399 stores=71 cycles=880 load_stalls=69 memory_stalls=384 redirects=12 fault=0 gpio=00000004
+tb/tb_soc.sv:65: $finish called at 8836000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_104/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_104 serial=0 retired=404 stores=67 cycles=775 load_stalls=76 memory_stalls=267 redirects=12 fault=0 gpio=00000072
+tb/tb_soc.sv:65: $finish called at 7786000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_105/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_105 serial=0 retired=402 stores=60 cycles=783 load_stalls=66 memory_stalls=293 redirects=9 fault=0 gpio=00f60000
+tb/tb_soc.sv:65: $finish called at 7866000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_106/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_106 serial=0 retired=386 stores=60 cycles=726 load_stalls=71 memory_stalls=241 redirects=12 fault=0 gpio=0000000d
+tb/tb_soc.sv:65: $finish called at 7296000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_107/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_107 serial=0 retired=408 stores=72 cycles=912 load_stalls=79 memory_stalls=397 redirects=12 fault=0 gpio=fffffe59
+tb/tb_soc.sv:65: $finish called at 9156000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_108/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_108 serial=0 retired=414 stores=72 cycles=908 load_stalls=71 memory_stalls=397 redirects=11 fault=0 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 9116000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/random_109/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/random_109 serial=0 retired=391 stores=64 cycles=776 load_stalls=62 memory_stalls=293 redirects=13 fault=0 gpio=00000001
+tb/tb_soc.sv:65: $finish called at 7796000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/readonly/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/readonly serial=0 retired=1 stores=0 cycles=12 load_stalls=0 memory_stalls=7 redirects=0 fault=4 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 156000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/register_hazards/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/register_hazards serial=0 retired=8 stores=1 cycles=13 load_stalls=1 memory_stalls=0 redirects=0 fault=0 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 166000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/reserved_shift/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/reserved_shift serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=1 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 76000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/unmapped_load/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/unmapped_load serial=0 retired=1 stores=0 cycles=5 load_stalls=0 memory_stalls=0 redirects=0 fault=4 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 86000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/unsupported_mul/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/unsupported_mul serial=0 retired=0 stores=0 cycles=4 load_stalls=0 memory_stalls=0 redirects=0 fault=1 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 76000 (1ps)
+WARNING: tb/tb_soc.sv:30: $readmemh(programs/wrong_path_fault/program.hex): Not enough words in the file for the requested range [0:1023].
+PASS case=programs/wrong_path_fault serial=0 retired=1 stores=0 cycles=7 load_stalls=0 memory_stalls=0 redirects=1 fault=0 gpio=00000000
+tb/tb_soc.sv:65: $finish called at 106000 (1ps)

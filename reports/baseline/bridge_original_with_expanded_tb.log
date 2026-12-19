@@ -1,0 +1,2 @@
+FATAL: tb/tb_bridge.sv:150: Bridge watchdog timeout
+       Time: 100000000  Scope: tb_bridge

@@ -1,0 +1,5 @@
+PASS bridge transfers=22 writes=10 reads=12 apb_wait_cycles=0 configured_wait=0 gpio=00000000
+- tb/tb_bridge.sv:148: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 2us; walltime 0.000 s; speed 6.007 ms/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 2 MB

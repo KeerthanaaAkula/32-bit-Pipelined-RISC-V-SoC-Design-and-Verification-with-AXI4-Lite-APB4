@@ -1,0 +1,11 @@
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module apb_gpio declared here: rtl/apb_gpio.sv:2
+       :   -- module axi_lite_apb_bridge declared here: rtl/axi_lite_apb_bridge.sv:4
+       :   -- module rv32_alu declared here: rtl/rv32_alu.sv:1
+       :   -- module rv32_axi_master declared here: rtl/rv32_axi_master.sv:3
+       :   -- module rv32_decode declared here: rtl/rv32_decode.sv:2
+       :   -- module rv32_demo_top declared here: rtl/rv32_demo_top.sv:2
+       :   -- module rv32_pipeline declared here: rtl/rv32_pipeline.sv:5
+       :   -- module rv32_soc declared here: rtl/rv32_soc.sv:3
