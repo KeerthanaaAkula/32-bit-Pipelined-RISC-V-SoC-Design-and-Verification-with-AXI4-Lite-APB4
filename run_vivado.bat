@@ -39,7 +39,7 @@ if errorlevel 1 goto fail
 call :elaborate tb_soc portfolio_soc_sim || goto fail
 for /d %%D in (programs\*) do (
     if /i "%%~nxD"=="directed" (
-        call xsim portfolio_soc_sim -testplusarg "CASE=programs/%%~nxD" -tclbatch scripts\xsim_wave.tcl -wdb "%SIM%\directed.wdb" -onerror quit -onfinish quit -log "%SIM%\%%~nxD.log"
+        call xsim portfolio_soc_sim -testplusarg "CASE=programs/%%~nxD" -tclbatch scripts/xsim_wave.tcl -wdb "%SIM%\directed.wdb" -onerror quit -onfinish quit -log "%SIM%\%%~nxD.log"
     ) else (
         call xsim portfolio_soc_sim -testplusarg "CASE=programs/%%~nxD" -runall -onerror quit -onfinish quit -log "%SIM%\%%~nxD.log"
     )
@@ -54,7 +54,7 @@ if errorlevel 1 goto fail
 findstr /l /c:"PASS case=programs/directed serial=1" "%SIM%\serial.log" >nul || goto fail
 
 call :elaborate tb_bridge portfolio_bridge_sim || goto fail
-call xsim portfolio_bridge_sim -tclbatch scripts\xsim_wave.tcl -wdb "%SIM%\bridge.wdb" -onerror quit -onfinish quit -log "%SIM%\bridge.log"
+call xsim portfolio_bridge_sim -tclbatch scripts/xsim_wave.tcl -wdb "%SIM%\bridge.wdb" -onerror quit -onfinish quit -log "%SIM%\bridge.log"
 if errorlevel 1 goto fail
 findstr /l /c:"PASS bridge" "%SIM%\bridge.log" >nul || goto fail
 if not exist "%SIM%\bridge.wdb" goto fail
@@ -75,9 +75,9 @@ exit /b 0
 
 :elaborate
 if "%~3"=="" (
-    call xelab work.%~1 -s %~2 -debug typical -log "%SIM%\elab_%~2.log"
+    call xelab --timescale 1ns/1ps work.%~1 -s %~2 -debug typical -log "%SIM%\elab_%~2.log"
 ) else (
-    call xelab work.%~1 -s %~2 -debug typical -log "%SIM%\elab_%~2.log" %~3 "%~4"
+    call xelab --timescale 1ns/1ps work.%~1 -s %~2 -debug typical -log "%SIM%\elab_%~2.log" %~3 "%~4"
 )
 exit /b %errorlevel%
 
